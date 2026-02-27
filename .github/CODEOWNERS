@@ -1,0 +1,12 @@
+# Code owners
+* @deploymenttest/maintainers
+
+# CI/CD and security
+.github/ @deploymenttest/security-team
+SECURITY.md @deploymenttest/security-team
+
+# API and core functionality
+src/ @deploymenttest/backend-team
+
+# Tests
+tests/ @deploymenttest/qa-team
